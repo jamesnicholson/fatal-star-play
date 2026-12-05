@@ -1,6 +1,7 @@
-# Starfarer — play build
+# Fatal Star — play build
 
-The playable build of **Starfarer**, a pixel-art space game made for phones (portrait).
+The playable build of **Fatal Star** (formerly Starfarer), a pixel-art space game made for phones
+(portrait).
 
 **Play:** https://jamesnicholson.github.io/starfarer-play/
 
